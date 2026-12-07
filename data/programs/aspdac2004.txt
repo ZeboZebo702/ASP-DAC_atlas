@@ -1,10 +1,10 @@
 # ASP-DAC 2004
 # source: https://dblp.org/db/conf/aspdac/
-# (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)
+#   + 2 items of the proceedings that dblp lacks, from Crossref (https://api.crossref.org/works/<doi>, read 2026-12-07); authors not in dblp are written by name only
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
 # GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
-# Added: 2 items of the proceedings that dblp lacks, from Crossref (https://api.crossref.org/works/<doi>, read 2026-12-07); authors not in dblp are written by name only.
 # dblp lists this paper twice, kept once: New opportunities with the open architecture test system
 # dblp lists this paper twice, kept once: Opportunities with the open architecture test system
 # dblp lists this paper twice, kept once: A high efficiency 0.5W BTL class-D audio amplifier with RWDM technique

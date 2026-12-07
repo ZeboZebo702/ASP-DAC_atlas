@@ -1,10 +1,10 @@
 # ASP-DAC 2003
 # source: https://dblp.org/db/conf/aspdac/
-# (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)
+#   + 1 items of the proceedings that dblp lacks, from Crossref (https://api.crossref.org/works/<doi>, read 2026-12-07); authors not in dblp are written by name only
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
 # GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
-# Added: 1 items of the proceedings that dblp lacks, from Crossref (https://api.crossref.org/works/<doi>, read 2026-12-07); authors not in dblp are written by name only.
 BEAM: bus encoding based on instruction-set-aware memories | Yazdan Aghaghiri {Yazdan Aghaghiri Dblpcaxeecj}; Farzan Fallah {Farzan Fallah Dblpacxbiig}; Massoud Pedram {Massoud Pedram Dblppxmassoudpedram}
 Irredundant address bus encoding techniques based on adaptive codebooks for low power | Satoshi Komatsu {Satoshi Komatsu Dblpaixefif}; Masahiro Fujita {Masahiro Fujita Dblpfgxbhgi}
 Multi-parametric improvements for embedded systems using code-placement and address bus coding | Sri Parameswaran {Sri Parameswaran Dblpdixgcc}; Jörg Henkel {Jörg Henkel Dblphxjorghenkel}; Haris Lekatsas {Haris Lekatsas Dblphfxfbih}

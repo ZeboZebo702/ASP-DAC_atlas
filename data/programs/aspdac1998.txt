@@ -1,10 +1,10 @@
 # ASP-DAC 1998
 # source: https://dblp.org/db/conf/aspdac/
-# (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)
+#   + 6 items of the proceedings that dblp lacks, from Crossref (https://api.crossref.org/works/<doi>, read 2026-12-07); authors not in dblp are written by name only
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
 # GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
-# Added: 6 items of the proceedings that dblp lacks, from Crossref (https://api.crossref.org/works/<doi>, read 2026-12-07); authors not in dblp are written by name only.
 High-speed GaAs MESFET Digital IC Design for Optical Communication Systems | Kimikazu Sano {Kimikazu Sano Dblpjaxbfgi}; Koichi Narahara {Koichi Narahara Dblpehxecge}; Koichi Murata {Koichi Murata Dblpfdxegc}; Taiichi Otsuji {Taiichi Otsuji Dblpedxcdc}; Kiyomitsu Onodera {Kiyomitsu Onodera Dblphjxfjff}
 Design and Experimental Results of a 2V-Operation Single-Chip GaAs T/R-MMIC Front-End for 1.9-GHz Personal Communications | Kazuya Yamamoto {Kazuya Yamamoto Dblpfdxbiec}; Takao Moriwaki {Takao Moriwaki Dblpfgxfcij}; Yutaka Yoshii {Yutaka Yoshii Dblpbjxcfif}; Takayuki Fujii {Takayuki Fujii Dblpifxeieg}; Jun Otsuji {Jun Otsuji Dblphfxbgec}; Yoshinobu Sasaki {Yoshinobu Sasaki Dblpagxfach}; Yukio Miyazaki {Yukio Miyazaki Dblpbjxdfcj}; Kazuo Nishitani {Kazuo Nishitani Dblpeexefg}
 A Simple Architecture of Low Voltage GHz BiCMOS Four-Quadrant Analogue Multiplier using Complementary Voltage Follower | Simon Cimin Li {Simon Cimin Li Dblpegxgdcj}; Reggie Chien {Reggie Chien Dblpefxchej}; Jerry Chien {Jerry Chien Dblpeixfafc}; Kaung-Long Lin {Kaung-Long Lin Dblpcfxe}

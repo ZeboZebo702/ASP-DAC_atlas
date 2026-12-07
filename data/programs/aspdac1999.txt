@@ -1,10 +1,10 @@
 # ASP-DAC 1999
 # source: https://dblp.org/db/conf/aspdac/
-# (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)
+#   + 12 items of the proceedings that dblp lacks, from Crossref (https://api.crossref.org/works/<doi>, read 2026-12-07); authors not in dblp are written by name only
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
 # GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
-# Added: 12 items of the proceedings that dblp lacks, from Crossref (https://api.crossref.org/works/<doi>, read 2026-12-07); authors not in dblp are written by name only.
 # dblp lists this paper twice, kept once: A Single-Chip CMOS CCD Camera Interface Circuit with Digitally Controlled AGC
 Balanced Multi-Level Multi-Way Partitioning of Large Analog Circuits for Hierarchical Symbolic Analysis | Xiang-Dong Tan {Sheldon X.-D. Tan Dblptxsxdtan}; Chuanjin Richard Shi {Chuanjin Richard Shi Dblpcafxeaii}
 @invited EDA Roadmap and Future VLSI Design Technology Enhancement | T. Hiwatashi

@@ -120,13 +120,13 @@ def main():
     for year in sorted(rows):
         lines = [f"# ASP-DAC {year}",
                  (f"# source: https://dblp.org/db/conf/vlsid/vlsid2002.html (ASP-DAC 2002 was held together with VLSI Design 2002; one book for both)" if year == 2002 else "# source: https://dblp.org/db/conf/aspdac/"),
-                 "# (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)",
+                 "#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)",
                  "# All papers of the proceedings as dblp lists them, in the order of their first pages.",
                  "# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.",
                  f"# Left out: {skipped[year]} records with no authors."]
         if extra[year]:
-            lines.append(f"# Added: {extra[year]} items of the proceedings that dblp lacks, from Crossref (https://api.crossref.org/works/<doi>,"
-                         " read 2026-12-07); authors not in dblp are written by name only.")
+            lines.insert(3, f"#   + {extra[year]} items of the proceedings that dblp lacks, from Crossref (https://api.crossref.org/works/<doi>,"
+                            " read 2026-12-07); authors not in dblp are written by name only")
         seen, body = set(), []
         for art, key, title, people, doi, typ in sorted(rows[year]):
             tk = title_key(title)

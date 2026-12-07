@@ -1,10 +1,10 @@
 # ASP-DAC 1997
 # source: https://dblp.org/db/conf/aspdac/
-# (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)
+#   + 25 items of the proceedings that dblp lacks, from Crossref (https://api.crossref.org/works/<doi>, read 2026-12-07); authors not in dblp are written by name only
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
 # GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
-# Added: 25 items of the proceedings that dblp lacks, from Crossref (https://api.crossref.org/works/<doi>, read 2026-12-07); authors not in dblp are written by name only.
 Co-evaluation of FPGA architectures and the CAD system for telecommunication | Tsunemasa Hayashi {Tsunemasa Hayashi Dblpbcjxaief}; Atsushi Takahara {Atsushi Takahara Dblpahxddac}; Ken-nosuke Fukami {Ken-nosuke Fukami Dblpgjxcghh}
 A rapid prototyping method for top-down design of system-on-chip devices using LPGAs | Fumio Suzuki {Fumio Suzuki Dblpbixcege}; Hisao Koizumi {Hisao Koizumi Dblphjxcheg}; Katsuhiko Seo {Katsuhiko Seo Dblpcaxgdbc}; Hiroto Yasuura {Hiroto Yasuura Dblpedxebej}; M. Hiramine; K. Okino; Zvi Or-Bach {Zvi Or-Bach Dblphaxfdfg}
 Performance test of Viterbi decoder for wideband CDMA system | Jang-Hyun Park {Jang-Hyun Park Dblpefxdcbb}; Yea-Chul Rho {Yea-Chul Rho Dblpbcjxaiai}
