@@ -1,0 +1,46 @@
+# All ASP-DAC conferences (Asia and South Pacific Design Automation Conference), held every January
+# since 1997; the first one was in August 1995, and there was none in 1996
+# (ASP-DAC 1995 = 1st, ASP-DAC 1997 = 2nd, ASP-DAC 2026 = 31st, ASP-DAC 2027 = 32nd).
+#
+# n        number of the conference
+# year     year it took place
+# dates    dates of the conference
+# place    city and country
+# web      where dates and place were read: the list of past conferences on the ASP-DAC site
+#          (https://www.aspdac.com/aspdac2022/history/index.html) and the dblp records of the proceedings
+#          for 1995-2022, dblp for 2023-2026, the ASP-DAC 2027 site for 2027
+# program  the file in data/programs/ with its papers ("" = not added yet)
+# checked  true when dates and place were read on the proceedings' record or the conference's own pages
+
+- {n: 1, year: 1995, dates: "August 29 - September 1, 1995", place: "Makuhari, Chiba, Japan (held with VLSI'95 and CHDL'95)", web: "https://www.aspdac.com/aspdac2022/history/index.html", program: "aspdac1995.txt", checked: true}
+- {n: 2, year: 1997, dates: "January 28-31, 1997", place: "Makuhari, Chiba, Japan", web: "https://www.aspdac.com/aspdac2022/history/index.html", program: "aspdac1997.txt", checked: true}
+- {n: 3, year: 1998, dates: "February 10-13, 1998", place: "Yokohama, Japan", web: "https://www.aspdac.com/aspdac2022/history/index.html", program: "aspdac1998.txt", checked: true}
+- {n: 4, year: 1999, dates: "January 18-21, 1999", place: "Hong Kong", web: "https://www.aspdac.com/aspdac2022/history/index.html", program: "aspdac1999.txt", checked: true}
+- {n: 5, year: 2000, dates: "January 25-28, 2000", place: "Yokohama, Japan", web: "https://www.aspdac.com/aspdac2022/history/index.html", program: "aspdac2000.txt", checked: true}
+- {n: 6, year: 2001, dates: "January 30 - February 2, 2001", place: "Yokohama, Japan", web: "https://www.aspdac.com/aspdac2022/history/index.html", program: "aspdac2001.txt", checked: true}
+- {n: 7, year: 2002, dates: "January 7-11, 2002", place: "Bangalore, India (held with VLSI Design 2002)", web: "https://www.aspdac.com/aspdac2022/history/index.html", program: "aspdac2002.txt", checked: true}
+- {n: 8, year: 2003, dates: "January 21-24, 2003", place: "Kitakyushu, Japan", web: "https://www.aspdac.com/aspdac2022/history/index.html", program: "aspdac2003.txt", checked: true}
+- {n: 9, year: 2004, dates: "January 27-30, 2004", place: "Yokohama, Japan", web: "https://www.aspdac.com/aspdac2022/history/index.html", program: "aspdac2004.txt", checked: true}
+- {n: 10, year: 2005, dates: "January 18-21, 2005", place: "Shanghai, China", web: "https://www.aspdac.com/aspdac2022/history/index.html", program: "aspdac2005.txt", checked: true}
+- {n: 11, year: 2006, dates: "January 24-27, 2006", place: "Yokohama, Japan", web: "https://www.aspdac.com/aspdac2022/history/index.html", program: "aspdac2006.txt", checked: true}
+- {n: 12, year: 2007, dates: "January 23-26, 2007", place: "Yokohama, Japan", web: "https://www.aspdac.com/aspdac2022/history/index.html", program: "aspdac2007.txt", checked: true}
+- {n: 13, year: 2008, dates: "January 21-24, 2008", place: "Seoul, Korea", web: "https://www.aspdac.com/aspdac2022/history/index.html", program: "aspdac2008.txt", checked: true}
+- {n: 14, year: 2009, dates: "January 19-22, 2009", place: "Yokohama, Japan", web: "https://www.aspdac.com/aspdac2022/history/index.html", program: "aspdac2009.txt", checked: true}
+- {n: 15, year: 2010, dates: "January 18-21, 2010", place: "Taipei, Taiwan", web: "https://www.aspdac.com/aspdac2022/history/index.html", program: "aspdac2010.txt", checked: true}
+- {n: 16, year: 2011, dates: "January 25-28, 2011", place: "Yokohama, Japan", web: "https://www.aspdac.com/aspdac2022/history/index.html", program: "aspdac2011.txt", checked: true}
+- {n: 17, year: 2012, dates: "January 30 - February 2, 2012", place: "Sydney, Australia", web: "https://www.aspdac.com/aspdac2022/history/index.html", program: "aspdac2012.txt", checked: true}
+- {n: 18, year: 2013, dates: "January 22-25, 2013", place: "Yokohama, Japan", web: "https://www.aspdac.com/aspdac2022/history/index.html", program: "aspdac2013.txt", checked: true}
+- {n: 19, year: 2014, dates: "January 20-23, 2014", place: "Singapore", web: "https://www.aspdac.com/aspdac2022/history/index.html", program: "aspdac2014.txt", checked: true}
+- {n: 20, year: 2015, dates: "January 19-22, 2015", place: "Chiba, Japan", web: "https://www.aspdac.com/aspdac2022/history/index.html", program: "aspdac2015.txt", checked: true}
+- {n: 21, year: 2016, dates: "January 25-28, 2016", place: "Macao", web: "https://www.aspdac.com/aspdac2022/history/index.html", program: "aspdac2016.txt", checked: true}
+- {n: 22, year: 2017, dates: "January 16-19, 2017", place: "Chiba, Japan", web: "https://www.aspdac.com/aspdac2022/history/index.html", program: "aspdac2017.txt", checked: true}
+- {n: 23, year: 2018, dates: "January 22-25, 2018", place: "Jeju, Korea", web: "https://www.aspdac.com/aspdac2022/history/index.html", program: "aspdac2018.txt", checked: true}
+- {n: 24, year: 2019, dates: "January 21-24, 2019", place: "Tokyo, Japan", web: "https://www.aspdac.com/aspdac2022/history/index.html", program: "aspdac2019.txt", checked: true}
+- {n: 25, year: 2020, dates: "January 13-16, 2020", place: "Beijing, China", web: "https://www.aspdac.com/aspdac2022/history/index.html", program: "aspdac2020.txt", checked: true}
+- {n: 26, year: 2021, dates: "January 18-21, 2021", place: "Tokyo, Japan (online)", web: "https://www.aspdac.com/aspdac2022/history/index.html", program: "aspdac2021.txt", checked: true}
+- {n: 27, year: 2022, dates: "January 17-20, 2022", place: "Taipei, Taiwan (online)", web: "https://www.aspdac.com/aspdac2022/history/index.html", program: "aspdac2022.txt", checked: true}
+- {n: 28, year: 2023, dates: "January 16-19, 2023", place: "Tokyo, Japan", web: "https://dblp.org/db/conf/aspdac/", program: "aspdac2023.txt", checked: true}
+- {n: 29, year: 2024, dates: "January 22-25, 2024", place: "Incheon, Korea", web: "https://dblp.org/db/conf/aspdac/", program: "aspdac2024.txt", checked: true}
+- {n: 30, year: 2025, dates: "January 20-23, 2025", place: "Tokyo, Japan", web: "https://dblp.org/db/conf/aspdac/", program: "aspdac2025.txt", checked: true}
+- {n: 31, year: 2026, dates: "January 19-22, 2026", place: "Hong Kong", web: "https://dblp.org/db/conf/aspdac/", program: "aspdac2026.txt", checked: true}
+- {n: 32, year: 2027, dates: "January 25-28, 2027", place: "Tokyo, Japan", web: "https://www.aspdac.com/aspdac2027/", program: "", checked: true}

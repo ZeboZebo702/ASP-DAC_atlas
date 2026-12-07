@@ -1,0 +1,115 @@
+# ASP-DAC 1998
+# source: https://dblp.org/db/conf/aspdac/
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-07)
+#   + 6 items of the proceedings that dblp lacks, from Crossref (https://api.crossref.org/works/<doi>, read 2026-12-07); authors not in dblp are written by name only
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
+# Left out: 0 records with no authors.
+High-speed GaAs MESFET Digital IC Design for Optical Communication Systems | Kimikazu Sano {Kimikazu Sano Dblpjaxbfgi}; Koichi Narahara {Koichi Narahara Dblpehxecge}; Koichi Murata {Koichi Murata Dblpfdxegc}; Taiichi Otsuji {Taiichi Otsuji Dblpedxcdc}; Kiyomitsu Onodera {Kiyomitsu Onodera Dblphjxfjff}
+Design and Experimental Results of a 2V-Operation Single-Chip GaAs T/R-MMIC Front-End for 1.9-GHz Personal Communications | Kazuya Yamamoto {Kazuya Yamamoto Dblpfdxbiec}; Takao Moriwaki {Takao Moriwaki Dblpfgxfcij}; Yutaka Yoshii {Yutaka Yoshii Dblpbjxcfif}; Takayuki Fujii {Takayuki Fujii Dblpifxeieg}; Jun Otsuji {Jun Otsuji Dblphfxbgec}; Yoshinobu Sasaki {Yoshinobu Sasaki Dblpagxfach}; Yukio Miyazaki {Yukio Miyazaki Dblpbjxdfcj}; Kazuo Nishitani {Kazuo Nishitani Dblpeexefg}
+A Simple Architecture of Low Voltage GHz BiCMOS Four-Quadrant Analogue Multiplier using Complementary Voltage Follower | Simon Cimin Li {Simon Cimin Li Dblpegxgdcj}; Reggie Chien {Reggie Chien Dblpefxchej}; Jerry Chien {Jerry Chien Dblpeixfafc}; Kaung-Long Lin {Kaung-Long Lin Dblpcfxe}
+HW-SW Co-Synthesis: The Present and The Future (Embedded Tutorial) | Sri Parameswaran {Sri Parameswaran Dblpdixgcc}
+Parallelization in Co-Compilation for Configurable Accelerators | Jürgen Becker {Jürgen Becker Dblpbxjurgenbecker}; Reiner W. Hartenstein {Reiner W. Hartenstein Dblphxrwhartenstein}; Michael Herz {Michael Herz Dblpbbxcie}; Ulrich Nageldinger {Ulrich Nageldinger Dblphfxbegf}
+Delay and Noise Formulas for Capacitively Coupled Distributed RC Lines | Hiroshi Kawaguchi {Hiroshi Kawaguchi Dblpaaxjef}; Takayasu Sakurai {Takayasu Sakurai Dblpdhxgddf}
+Reduced Order Macromodel of Coupled Interconnects for Timing and Functional Verification of Sub Half-micron IC Designs | Davide Pandini {Davide Pandini Dblphaxbdg}; Primo Scandolara {Primo Scandolara Dblpdhxfabg}; Carlo Guardiani {Carlo Guardiani Dblpggxbjha}
+A New LSI Performance Prediction Model for Interconnection Analysis of Future LSIs | Shuji Takahashi {Shuji Takahashi Dblpggxcdhh}; Masato Edahiro {Masato Edahiro Dblpbcxbdcb}; Yoshihiro Hayashi {Yoshihiro Hayashi Dblphixfhba}
+New Methods to Find Optimal Non-Disjoint Bi-Decompositions | Shigeru Yamashita {Shigeru Yamashita Dblpiexihi}; Hiroshi Sawada {Hiroshi Sawada Dblpifxebf}; Akira Nagoya {Akira Nagoya Dblpcbxgbcd}
+A Heuristic Algorithm to Design AND-OR-EXOR Three-Level Networks | Debatosh Debnath {Debatosh Debnath Dblpbcxdiac}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+ETDD-Based Synthesis of Term-Based FPGAs for Incompletely Specified Boolean Functions | Gueesang Lee {Gueesang Lee Dblpaexbabe}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Function Decomposition and Synthesis Using Linear Sifting | Christoph Meinel {Christoph Meinel Dblpmxcmeinel}; Fabio Somenzi {Fabio Somenzi Dblpgcxfdaa}; Thorsten Theobald {Thorsten Theobald Dblptxthorstentheobald}
+Optimized Array Index Computation in DSP Programs | Rainer Leupers {Rainer Leupers Dblpbexgdag}; Anupam Basu {Anupam Basu Dblpddxbdi}; Peter Marwedel {Peter Marwedel Dblpmxpetermarwedel}
+Binding and Scheduling Algorithms for Highly Retargetable Compilation | Masayuki Yamaguchi {Masayuki Yamaguchi Dblphhxghee}; Nagisa Ishiura {Nagisa Ishiura Dblpjbxbceb}; Takashi Kambe {Takashi Kambe Dblphcxgghd}
+Unrolling Loops With Indeterminate Loop Counts in System Level Pipelines | Hui Guo {Hui Guo Dblphaxcccbyb}; Sri Parameswaran {Sri Parameswaran Dblpdixgcc}
+Quantitative Selection of Media Benchmarks | Chunho Lee {Chunho Lee Dblpjcxbdbd}; Miodrag Potkonjak {Miodrag Potkonjak Dblppxmiodragpotkonjak}
+Reliable Threshold Voltage Determination for Sub-0.1µm Gate Length MOSFET's | Morikazu Tsuno {Morikazu Tsuno Dblpigxgjbh}; Masato Suga {Masato Suga Dblpjhxgahd}; Masayasu Tanaka {Masayasu Tanaka Dblpabxdagd}; Kentaro Shibahara {Kentaro Shibahara Dblpefxefgh}; Mitiko Miura-Mattausch {Mitiko Miura-Mattausch Dblpccxghfg}; Masataka Hirose {Masataka Hirose Dblpbixgcea}
+Inverse Modeling - A Promising Approach to Know What Is Made and What Should Be Made | Seiichiro Yamaguchi {Seiichiro Yamaguchi Dblpbfxcgaa}; Hiroshi Goto {Hiroshi Goto Dblpigxbgig}
+Concurrent Technology, Device, and Circuit Development for EEPROMs | Ute Feldmann {Ute Feldmann Dblpiaxbgid}; Ronald Kakoschke {Ronald Kakoschke Dblpbedxhggc}; Mitiko Miura-Mattausch {Mitiko Miura-Mattausch Dblpccxghfg}; G. Schraud {G. Schraud Dblpfaxdage}
+TCAD/DA for MPU and ASIC Development | Hiroo Masuda {Hiroo Masuda Dblpjixfjaa}; Katsumi Tsuneno {Katsumi Tsuneno Dblphexdcaa}; Hisako Sato {Hisako Sato Dblpidxbecc}; Kazutaka Mori {Kazutaka Mori Dblpdhxgdhd}
+@invited Coupling Of Synthesis And Layout: Challenges And Solutions | Jason Cong {Jason Cong Dblpcxjasoncong}
+Logical-Physical Co-design for Deep Submicron Circuits: Challenges and Solutions (Embedded Tutorial) | Massoud Pedram {Massoud Pedram Dblppxmassoudpedram}
+@invited Postion Paper For "Coupling Of Synthesis And Layout: Challenges And Solutions" | Takashi Mitsuhashi {Takashi Mitsuhashi Dblpihxdhgh}
+A Low Power 2-D DCT Chip Design Using Direct 2-D Algorithm | Liang-Gee Chen {Liang-Gee Chen Dblpfhxdccj}; Juing-Ying Jiu {Juing-Ying Jiu Dblpbixefhj}; Hao-Chieh Chang {Hao-Chieh Chang Dblphgxdebd}; Yung-Pin Lee {Yung-Pin Lee Dblpgixcjca}; Chung-Wei Ku {Chung-Wei Ku Dblpbdxffj}
+Low Power Realization of FIR Filters Implemented using Distributed Arithmetic | Mahesh Mehendale {Mahesh Mehendale Dblpecxdfjh}; Amit Sinha {Amit Sinha Dblpihxcied}; Sunil D. Sherlekar {Sunil D. Sherlekar Dblpiexgcj}
+An Efficient Variable-Length Tap FIR Filter Chip | Sung Hyun Yoon {Sung Hyun Yoon Dblphexcga}; Myung Hoon Sunwoo {Myung Hoon Sunwoo Dblpjgxgif}
+Effective Simulation for the Giga-scale Massively Parallel Supercomputer SR2201 | Kaoru Suzuki {Kaoru Suzuki Dblpijxbcih}; Shunsuke Miyamoto {Shunsuke Miyamoto Dblpfaxbgge}; Masato Kurosaki {Masato Kurosaki Dblpcjxbahi}; Junji Nakagoshi {Junji Nakagoshi Dblpghxbhgb}
+A Top-down Hardware/Software Co-Simulation Method for Embedded Systems Based Upon a Component Logical Bus Architecture | Mitsuhiro Yasuda {Mitsuhiro Yasuda Dblpbixcgde}; Katsuhiko Seo {Katsuhiko Seo Dblpcaxgdbc}; Hisao Koizumi {Hisao Koizumi Dblphjxcheg}; Barry Shackleford {Barry Shackleford Dblpdjxcfce}; Fumio Suzuki {Fumio Suzuki Dblpbixcege}
+A Hardware Software Cosimulation Backplane with Automatic Interface Generation | Wonyong Sung {Wonyong Sung Dblpccxbjhf}; Soonhoi Ha {Soonhoi Ha Dblphxsoonhoiha}
+On the CSC Property of Signal Transition Graph Specifications for Asynchronous Circuit Design | Mohit Sahni {Mohit Sahni Dblpjfxdaih}; Takashi Nanya {Takashi Nanya Dblpdixgjbd}
+Practical Synthesis of Speed-Independent Circuits Using Unfoldings | Uisok Kim {Uisok Kim Dblphjxbcge}; Dong-Ik Lee {Dong-Ik Lee Dblphjxghgh}
+Automated Design of Wave Pipelined Multiport Register Files | Kouji Takano {Kouji Takano Dblpdixdicc}; Takehito Sasaki {Takehito Sasaki Dblpgbxjd}; Nobuyuki Oba {Nobuyuki Oba Dblpoxnobuyukiohba}; Hiroaki Kobayashi {Hiroaki Kobayashi Dblpcexbheg}; Tadao Nakamura {Tadao Nakamura Dblpabxfgjf}
+@invited Design And EDA Roadmap | G. Ledenbach {G. Ledenbach Dblpdcxcdfe}
+Considering Testability during High-level Design (Embedded Tutorial) | Sujit Dey {Sujit Dey Dblpdxsujitdey}; Anand Raghunathan {Anand Raghunathan Dblphexdheh}; Rabindra K. Roy {Rabindra K. Roy Dblpcaxeaii}
+Partial Scan Design Methods Based on Internally Balanced Structure | Tomoya Takasaki {Tomoya Takasaki Dblpefxfjhg}; Tomoo Inoue {Tomoo Inoue Dblphbxbgbf}; Hideo Fujiwara {Hideo Fujiwara Dblpgexbbeg}
+Model Checking: Its Basics and Reality (Embedded Tutorial) | Masahiro Fujita {Masahiro Fujita Dblpfgxbhgi}
+A Survey for Pass-Transistor Logic Technologies - Recent Researches and Developments and Future Prospects (Embedded Tutorial) | Kazuo Taki {Kazuo Taki Dblphfxejjd}
+ALPS: An Automatic Layouter for Pass-Transistor Cell Synthesis | Yasuhiko Sasaki {Yasuhiko Sasaki Dblpgfxgfia}; Kunihito Rikino {Kunihito Rikino Dblpegxechc}; Kazuo Yano {Kazuo Yano Dblpefxfghi}
+@invited NTRS-97 - Upcoming Deep Sub Micron Eda Tools Requirements | G. Ledenbach {G. Ledenbach Dblpdcxcdfe}
+Software Licensing Models in the EDA Industry | Dinesh R. Bettadapur {Dinesh R. Bettadapur Dblpghxdfcd}
+Pre-layout Delay Calculation Specification for CMOS ASIC Libraries | Hisakazu Edamatsu {Hisakazu Edamatsu Dblpfaxdjb}; Katsumi Homma {Katsumi Homma Dblpegxecab}; Masaru Kakimoto {Masaru Kakimoto Dblpcaxcccj}; Yutaka Koike {Yutaka Koike Dblpdjxegbf}; Kinya Tabuchi {Kinya Tabuchi Dblpegxeh}
+CHDStd - A Model for Deep Submicron Design Tools | Donald Cottrell {Donald Cottrell Dblpiaxdeff}; David Mallis {David Mallis Dblpdgxcdcc}; Joseph Morrell {Joseph Morrell Dblpjgxdgfi}
+Hierarchy - A CHDStd Tool for the Coming Deep Submicron Complex Design Crisis | S. Grout {S. Grout Dblpdbxcbhd}; G. Ledenbach {G. Ledenbach Dblpdcxcdfe}; R. G. Bushroe {R. G. Bushroe Dblpfaxdcje}; P. Fisher {P. Fisher Dblpbdxcche}; Donald Cottrell {Donald Cottrell Dblpiaxdeff}; David Mallis {David Mallis Dblpdgxcdcc}; S. DasGupta {S. DasGupta Dblpfjxefgg}; Joseph Morrell {Joseph Morrell Dblpjgxdgfi}; J. Sayah {J. Sayah Dblpdaxcaee}; R. Gupta {R. Gupta Dblpgfxgidg}; P. T. Patel {P. T. Patel Dblpjdxhaeb}; P. Adams {P. Adams Dblpjhxbgii}
+ATM Cell Modelling using Objective VHDL | Alberto Allara {Alberto Allara Dblpjfxbbbj}; Massimo Bombana {Massimo Bombana Dblpadxdeab}; Patrizia Cavalloro {Patrizia Cavalloro Dblpfbxccib}; Wolfgang Nebel {Wolfgang Nebel Dblpnxwolfgangnebel}; Wolfram Putzke-Röming {Wolfram Putzke-Röming Dblpcexbjcc}; Martin Radetzki {Martin Radetzki Dblpjexfbh}
+A High-Level Synthesis System for Digital Signal Processing Based on Enumerating Data-Flow Graphs | Nozomu Togawa {Nozomu Togawa Dblpjexbejh}; Takafumi Hisaki {Takafumi Hisaki Dblpbaxdfig}; Masao Yanagisawa {Masao Yanagisawa Dblphhxddjg}; Tatsuo Ohtsuki {Tatsuo Ohtsuki Dblpjdxbhjc}
+Module Selection Using Manufacturing Information | Hiroyuki Tomiyama {Hiroyuki Tomiyama Dblpgixbdbe}; Hiroto Yasuura {Hiroto Yasuura Dblpedxebej}
+Techniques for Functional Test Pattern Execution | Inki Hong {Inki Hong Dblpgaxfjee}; Miodrag Potkonjak {Miodrag Potkonjak Dblppxmiodragpotkonjak}
+Heterogeneous BISR-approach using System Level Synthesis Flexibility | Inki Hong {Inki Hong Dblpgaxfjee}; Miodrag Potkonjak {Miodrag Potkonjak Dblppxmiodragpotkonjak}; Ramesh Karri {Ramesh Karri Dblpcgxbfij}
+An Integrated Flow for Technology Remapping and Placement of Sub-half-micron Circuits | Jinan Lou {Jinan Lou Dblpbfxcgfe}; Amir H. Salek {Amir H. Salek Dblpdixbchd}; Massoud Pedram {Massoud Pedram Dblppxmassoudpedram}
+Scan-chain Optimization Algorithms for Multiple Scan-paths | Susumu Kobayashi {Susumu Kobayashi Dblpjcxdgj}; Masato Edahiro {Masato Edahiro Dblpbcxbdcb}; Mikio Kubo {Mikio Kubo Dblphjxefgc}
+A Clock-Gating Method for Low-Power LSI Design | Takeshi Kitahara {Takeshi Kitahara Dblpfaxejfa}; Fumihiro Minami {Fumihiro Minami Dblpgfxgdje}; Toshiaki Ueda {Toshiaki Ueda Dblpaixeefg}; Kimiyoshi Usami {Kimiyoshi Usami Dblpjgxehfe}; Seiichi Nishio {Seiichi Nishio Dblpigxbjag}; Masami Murakata {Masami Murakata Dblpcbxbhdj}; Takashi Mitsuhashi {Takashi Mitsuhashi Dblpihxdhgh}
+Power Reduction in Microprocessor Chips by Gated Clock Routing | Jaewon Oh {Jaewon Oh Dblpgexebdd}; Massoud Pedram {Massoud Pedram Dblppxmassoudpedram}
+TITAC-2: An Asynchronous 32-bit Microprocessor | Akihiro Takamura {Akihiro Takamura Dblpdfxdcaa}; Motokazu Ozawa {Motokazu Ozawa Dblphhxbdef}; Izumi Fukasaku {Izumi Fukasaku Dblpfdxcdjj}; Taro Fujii {Taro Fujii Dblpgcxehfc}; Yoichiro Ueno {Yoichiro Ueno Dblpdcxdgij}; Masashi Imai {Masashi Imai Dblpfdxfdjf}; Masashi Kuwako {Masashi Kuwako Dblpbfxegbe}; Takashi Nanya {Takashi Nanya Dblpdixgjbd}
+Power-Pro: Programmable Power Management Architecture | Tohru Ishihara {Tohru Ishihara Dblpcjxegci}; Hiroto Yasuura {Hiroto Yasuura Dblpedxebej}
+Low Power Micoprocessors for Comparative Study on Bus Architecture and Multiplexer Architecture | Satoshi Komatsu {Satoshi Komatsu Dblpaixefif}; Makoto Ikeda {Makoto Ikeda Dblpcjxbffc}; Kunihiro Asada {Kunihiro Asada Dblpbhxidc}
+Metacore: A Configurable and Instruction Level Extensible DSP Core | Jin-Hyuk Yang {Jin-Hyuk Yang Dblpbfxcbjg}; Byung-Woon Kim {Byung-Woon Kim Dblpbaxgjgh}; Sung-Won Seo {Sung-Won Seo Dblpedxdaja}; Sang-Jun Nam {Sang-Jun Nam Dblpdjxdbhh}; Chang-Ho Ryu {Chang-Ho Ryu Dblphaxjbj}; Jang-Ho Cho {Jang-Ho Cho Dblpahxgffh}; Chong-Min Kyung {Chong-Min Kyung Dblpdaxcgib}
+A Design of Sound Synthesis IC | Ho Keun Jang {Ho Keun Jang Dblpabxdbid}
+An Effcient 2-D Convolver Chip for Real Time Image Processing | Se Young Eun {Se Young Eun Dblpafxdhff}; Myung Hoon Sunwoo {Myung Hoon Sunwoo Dblpjgxgif}
+FPGA for High-Performance Bit-Serial Pipeline Datapath | Tsuyoshi Isshiki {Tsuyoshi Isshiki Dblpbbxbghi}; Takenobu Shimizugashira {Takenobu Shimizugashira Dblphfxgce}; Akihisa Ohta {Akihisa Ohta Dblpdbxgcif}; Imanuddin Amril {Imanuddin Amril Dblpfgxdhaf}; Hiroaki Kunieda {Hiroaki Kunieda Dblpaexgdgd}
+A New Multiport Memory for High Performance Parallel Processor System with Shared Memory | Keiichi Hirano {Keiichi Hirano Dblpbjxbjdc}; Taizou Ono {Taizou Ono Dblpciaxaafh}; Hiroyuki Kurino {Hiroyuki Kurino Dblpcdxddef}; Mitsumasa Koyanagi {Mitsumasa Koyanagi Dblpbcxfieh}
+A Low Power 50MHz FFT Processor with Cyclic Extension and Shaping Filter | Mark A. Bickerstaff {Mark A. Bickerstaff Dblpcdxhdaf}; T. Arivoli {T. Arivoli Dblpjcxdfib}; Philip J. Ryan {Philip J. Ryan Dblpijxbgdb}; Neil Weste {Neil Weste Dblpcaxgead}; David J. Skellern {David J. Skellern Dblpfhxefia}
+The MINC (Multistage Interconnection Network with Cache Control Mechanism) Chip | Takashi Midorikawa {Takashi Midorikawa Dblpchxcdgc}; Takayuki Kamei {Takayuki Kamei Dblpicxfigh}; Toshihiro Hanawa {Toshihiro Hanawa Dblpjgxfdef}; Hideharu Amano {Hideharu Amano Dblpfjxbffi}
+A CMOS Smart Image Sensor LSI for Focal-Plane Compression | Shoji Kawahito {Shoji Kawahito Dblpcaxbfcj}; Makoto Yoshida {Makoto Yoshida Dblphfxcece}; Masaaki Sasaki {Masaaki Sasaki Dblphfxghad}; Daisuke Miyazaki {Daisuke Miyazaki Dblpgfxfjca}; Yoshiaki Tadokoro {Yoshiaki Tadokoro Dblpfgxgjgj}; Kenji Murata {Kenji Murata Dblpigxbeed}; Shiro Doushou {Shiro Doushou Dblpgfxdgbe}; Akira Matsuzawa {Akira Matsuzawa Dblpiexceg}
+A ±1.5V 4MHz Low-Pass Gm-C Filter in CMOS | Changsik Yoo {Changsik Yoo Dblpfgxbjc}; Wonchan Kim {Wonchan Kim Dblpbixcchd}
+Motion Adaptive Image Sensor | Takayuki Hamamoto {Takayuki Hamamoto Dblpeaxccch}; Kiyoharu Aizawa {Kiyoharu Aizawa Dblphbxfecg}; Mitsutoshi Hatori {Mitsutoshi Hatori Dblpbhxdabc}
+Timing Analysis and Optimization: From Devices to Systems (Abstract of Embedded Tutorial) | Anirudh Devgan {Anirudh Devgan Dblpfbxdgac}; Sandip Kundu {Sandip Kundu Dblpiexbdjg}
+Dual-loop Digital PLL Design for Adaptive Clock Recovery | Tae Hun Kim {Tae Hun Kim Dblpjhxfedh}; Beomsup Kim {Beomsup Kim Dblpgcxfffc}
+High-Level Estimation Techniques for Usage in Hardware/Software Co-Design | Jörg Henkel {Jörg Henkel Dblphxjorghenkel}; Rolf Ernst {Rolf Ernst Dblpexrolfernst}
+Loop Pipelining in Hardware-Software Partitioning | Jinhwan Jeon {Jinhwan Jeon Dblpffxdgai}; Kiyoung Choi {Kiyoung Choi Dblpfdxcefj}
+A Performance Maximization Algorithm to Design ASIPs under the Constraint of Chip Area Including RAM and ROM Sizes | Nguyen-Ngoc Bình {Nguyen-Ngoc Bình Dblpejxecdf}; Masaharu Imai {Masaharu Imai Dblpffxdbec}; Yoshinori Takeuchi {Yoshinori Takeuchi Dblpcdxbce}
+Simultaneous Wire Sizing and Wire Spacing in Post-Layout Performance Optimization | Jiang-An He {Jiang-An He Dblpdjxcad}; Hideaki Kobayashi {Hideaki Kobayashi Dblpaixfejd}
+Hierarchical LVS Based on Hierarchy Rebuilding | Wonjong Kim {Wonjong Kim Dblpbexedjd}; Hyunchul Shin {Hyunchul Shin Dblpijxeijg}
+Curvilinear Detailed Routing Algorithm and Its Extension to Wire-Spreading and Wire-Fattening | Toshiyuki Hama {Toshiyuki Hama Dblpchxghfi}; Hiroaki Etoh {Hiroaki Etoh Dblpcgxbghb}
+Tool Capabilities Needed for Designing 100 MHz Interconnects | Tim A. Schreyer {Tim A. Schreyer Dblpdexbgig}
+Development of a Support Tool for PCB Design with EMC Constraint | Yuji Tarui {Yuji Tarui Dblphhxdagb}; Takehiro Takahashi {Takehiro Takahashi Dblpggxeadc}; Noboru Schibuya {Noboru Schibuya Dblpdixfbd}
+An Analysis on VLSI Interconnection Considering Skin Effect | Tetsuhisa Mido {Tetsuhisa Mido Dblpacxccda}; Kunihiro Asada {Kunihiro Asada Dblpbhxidc}
+Design of Nonlinear Switched-Current Circuits Using Building Block Approach | X. Zeng {X. Zeng Dblpdgxgjf}; P. S. Tang {P. S. Tang Dblpfixcgjd}; C. K. Tse {C. K. Tse Dblptxcktse}
+A Circuit Design of 16x16 Multiplier Using Redundant Binary Arithmetic | Tae-Min Kim {Tae-Min Kim Dblpdhxdjjc}; Gun Sun Shin {Gun Sun Shin Dblpicxbee}
+A New Design for Double Edge Triggered Flip-flops | Massoud Pedram {Massoud Pedram Dblppxmassoudpedram}; Qing Wu {Qing Wu Dblpgcxggyc}; Xunwei Wu {Xunwei Wu Dblpeixcij}
+Space- and Time-Efficient BDD Construction via Working Set Control | Bwolen Yang {Bwolen Yang Dblpedxcfcd}; Yirng-An Chen {Yirng-An Chen Dblpajxdahj}; Randal E. Bryant {Randal E. Bryant Dblpbxrebryant}; David R. O'Hallaron {David R. O'Hallaron Dblpcjxbgga}
+Manipulation of *BMDs | Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}; Stefan Höreth {Stefan Höreth Dblpjbxejdg}
+Decision Diagrams for Discrete Functions: Classification and Unified Interpretation | Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+Reconfigurable Systems: A Survey (Embedded Tutorial) | Toshiaki Miyazaki {Toshiaki Miyazaki Dblpeixdgg}
+Reconfigurable Systems: Activities in Asia and South Pacific (Embedded Tutorial) | Hideharu Amano {Hideharu Amano Dblpfjxbffi}; Yuichiro Shibata {Yuichiro Shibata Dblphgxjja}
+@invited Asian-pacific LSI Business In The 21st Century | Osamu Karatsu {Osamu Karatsu Dblpiaxjgg}
+@invited LSI business of China in 21st century | Zizhen Xu {Zizhen Xu Dblpdcaxhccb}
+A Redundant Fault Identification Algorithm with Exclusive-OR Circuit Reduction | Miyako Tandai {Miyako Tandai Dblpacxcgah}; Takao Shinsha {Takao Shinsha Dblpegxchee}
+Interchangeable Boolean Functions and Their Effects on Redundancy in Logic Circuits | Debesh K. Das {Debesh K. Das Dblpdxdebeshkumardas}; Susanta Chakraborty {Susanta Chakraborty Dblpgixeche}; Bhargab B. Bhattacharya {Bhargab B. Bhattacharya Dblpbxbhargabbbhattacharya}
+Real Time Fault Injection Using Logic Emulators | Reza Sedaghat-Maman {Reza Sedaghat-Maman Dblpafxjib}; Erich Barke {Erich Barke Dblpadxegce}
+Integer Programming Models for Optimization Problems in Test Generation | João P. Marques Silva {João P. Marques Silva Dblpdeaxggieyb}
+A Fast and Accurate Method of Redesigning Analog Subcircuits for Technology Scaling | Seiji Funaba {Seiji Funaba Dblpijxfhc}; Akihiro Kitagawa {Akihiro Kitagawa Dblpacxbdaa}; Toshiro Tsukada {Toshiro Tsukada Dblpdixbhbd}; Goichi Yokomizo {Goichi Yokomizo Dblpegxfigg}
+A Novel Design Assistant for Analog Circuits | Markus Wolf {Markus Wolf Dblpdfxfhfgyb}; Ulrich Kleine {Ulrich Kleine Dblpagxeiea}; Frédéric Schafer {Frédéric Schafer Dblpbcxgjic}
+Automatic Test Generation for Linear Analog Circuits under Parameter Variations | Chuanjin Richard Shi {Chuanjin Richard Shi Dblpcafxeaii}; Michael W. Tian {Michael W. Tian Dblphixcigg}
+The Ensparsed LU Decomposition Method for Large Scale Circuit Transient Analysis | Reiji Suda {Reiji Suda Dblpfaxefbh}; Yoshio Oyanagi {Yoshio Oyanagi Dblpcbxbjb}
+FPART: A Multi-way FPGA Partitioning Procedure Based on the Improved FM Algorithm | Rongzheng Zhou {Rongzheng Zhou Dblpfdxceac}; Jiarong Tong {Jiarong Tong Dblpjixfacg}; Pushan Tang {Pushan Tang Dblpihxcei}
+An Incremental Placement and Global Routing Algorithm for Field-Programmable Gate Arrays | Nozomu Togawa {Nozomu Togawa Dblpjexbejh}; Kayoko Hagi {Kayoko Hagi Dblphbxccgh}; Masao Yanagisawa {Masao Yanagisawa Dblphhxddjg}; Tatsuo Ohtsuki {Tatsuo Ohtsuki Dblpjdxbhjc}
+An Architecture-oriented Routing Method for FPGAs Having Rich Hierarchical Routing Resources | Takahiro Murooka {Takahiro Murooka Dblpjgxbdbc}; Atsushi Takahara {Atsushi Takahara Dblpahxddac}; Toshiaki Miyazaki {Toshiaki Miyazaki Dblpeixdgg}; Akihiro Tsutsui {Akihiro Tsutsui Dblpfgxgjab}
+On the Optimal Sub-routing Structures of 2-D FPGA Greedy Routing Architectures | Jiaofeng Pan {Jiaofeng Pan Dblpbbxbgbb}; Yu-Liang Wu {Yu-Liang Wu Dblpwxdylwu}; C. K. Wong {C. K. Wong Dblpwxckwong}
+Mixed-Signal Hardware Description Languages in the Era of System-on-Silicon: Challenges and Opportunities (Abstract of Embedded Tutorial) | C.-J. Richard Shi {Chuanjin Richard Shi Dblpcafxeaii}
+Power Reduction in Pipelines | Sri Parameswaran {Sri Parameswaran Dblpdixgcc}; Hui Guo {Hui Guo Dblphaxcccbyb}
+A Hybrid Power Model for RTL Power Estimation | Yi-Min Jiang {Yi-Min Jiang Dblpjjxcgib}; Shi-Yu Huang {Shi-Yu Huang Dblpjjxccdj}; Kwang-Ting Cheng {Kwang-Ting Cheng Dblpcxkwangtingcheng}; Deborah C. Wang {Deborah C. Wang Dblpjjxddci}; ChingYen Ho {ChingYen Ho Dblpaaxdggb}
+Synthesis of Power Efficient Systems-on-Silicon | Darko Kirovski {Darko Kirovski Dblpibxegch}; Chunho Lee {Chunho Lee Dblpjcxbdbd}; Miodrag Potkonjak {Miodrag Potkonjak Dblppxmiodragpotkonjak}; William H. Mangione-Smith {William H. Mangione-Smith Dblpjaxcjfe}
+Air-Pressure-Model-Based Fast Algorithms for General Floorplan | Tomonori Izumi {Tomonori Izumi Dblpdbxcggd}; Atsushi Takahashi {Atsushi Takahashi Dblpdcxbicayb}; Yoji Kajitani {Yoji Kajitani Dblpabxdcd}
+Module Placement on BSG-Structure with Pre-Placed Modules and Rectilinear Modules | Shigetoshi Nakatake {Shigetoshi Nakatake Dblpecxfaci}; Masahiro Furuya {Masahiro Furuya Dblpabxfbhb}; Yoji Kajitani {Yoji Kajitani Dblpabxdcd}
+A Timing-Driven Global Routing Algorithm with Pin Assignment, Block Reshaping, and Positioning for Building Block Layout | Tetsushi Koide {Tetsushi Koide Dblpjaxdbcf}; Shin'ichi Wakabayashi {Shin'ichi Wakabayashi Dblpdaxbfhg}
+VLSI for Multimedia U-NII WLANs | Neil Weste {Neil Weste Dblpcaxgead}; David J. Skellern {David J. Skellern Dblpfhxefia}; Terry Percival {Terry Percival Dblpjfxghfh}
+Low-Power Implementation of H.324 Audiovisual Codec Dedicated to Mobile Computing | Takao Onoye {Takao Onoye Dblpdjxfjef}; Gen Fujita {Gen Fujita Dblpfgxfabb}; Hiroyuki Okuhata {Hiroyuki Okuhata Dblpgcxdjfh}; Morgan Hirosuke Miki {Morgan Hirosuke Miki Dblphgxchcj}; Isao Shirakawa {Isao Shirakawa Dblpfixhaad}
+CMOS Image Sensors with Video Compression | Shoji Kawahito {Shoji Kawahito Dblpcaxbfcj}; Yoshiaki Tadokoro {Yoshiaki Tadokoro Dblpfgxgjgj}; Akira Matsuzawa {Akira Matsuzawa Dblpiexceg}
