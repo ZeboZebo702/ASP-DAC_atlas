@@ -1,0 +1,25 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: aspdac                     # short id, lower case; ids of papers start with it ("aspdac2025:004")
+short: ASP-DAC
+name: Asia and South Pacific Design Automation Conference
+edition_word: conference       # "workshop" or "symposium" or "conference"
+repo: https://github.com/ZeboZebo702/ASP-DAC_atlas
+site: https://zebozebo702.github.io/ASP-DAC_atlas/
+intro: >-
+  Every circle is a person who wrote at least one paper at ASP-DAC (the Asia and South Pacific
+  Design Automation Conference), the main conference on electronic design automation in Asia and
+  the Pacific, held every January since 1997 (the first one was in 1995).
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are authors who wrote alone at ASP-DAC.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every
+  author an id of their own, so two people with the same name stay two circles.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: ASP-DAC 2027 (January 2027, Tokyo) is not in yet, and sessions and session chairs
+  are not in yet.
+talks_note: >-
+  The panels and keynotes that dblp lists are shown with a label and counted apart from the papers;
+  turn them off with the box “talks, panels and session chairs”. Session chairs will come later.
